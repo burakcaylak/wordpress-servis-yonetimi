@@ -1,0 +1,225 @@
+/* =========================================================
+   admin-listeler.css
+   Servis Yönetimi — Liste Kartları + Özet
+   Aylik-yemek-listesi stili ile uyumlu
+   ========================================================= */
+:root{
+  --servis-primary:#19468D;
+  --servis-primary-dark:#15376d;
+  --servis-text:#111827;
+  --servis-muted:#6b7280;
+  --servis-border:#e3e7f4;
+  --servis-border-soft:#e6e8ef;
+  --servis-card-bg:#ffffff;
+  --servis-pill-bg:#eef2ff;
+  --servis-pill-bord:#d7def7;
+  --servis-radius:.3rem;
+  --servis-gap:12px;
+}
+
+/* Sayfa başlığı */
+.servis-page-title{
+  margin:8px 0 20px;
+  color:var(--servis-primary);
+  letter-spacing:.2px;
+}
+
+/* Özet/üst bilgi */
+.servis-list-summary{
+  margin:10px 0 20px;
+  padding:14px 16px;
+  border:1px solid var(--servis-border-soft);
+  border-radius:var(--servis-radius);
+  background:#fff;
+  display:flex;
+  gap:24px;
+  align-items:center;
+  flex-wrap:wrap;
+  box-shadow:0 1px 3px rgba(0,0,0,.05);
+}
+.servis-summary-item{
+  display:flex;
+  align-items:center;
+  gap:8px;
+}
+.servis-summary-label{
+  font-size:13px;
+  font-weight:500;
+  color:var(--servis-muted);
+  text-transform:uppercase;
+  letter-spacing:.5px;
+  font-size:11px;
+}
+.servis-count-pill{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  font-size:13px;
+  font-weight:600;
+  border-radius:999px;
+  padding:4px 12px;
+  min-width:32px;
+  text-align:center;
+}
+.servis-count-pill-primary{
+  background:#eef2ff;
+  border:1px solid #d7def7;
+  color:var(--servis-primary);
+}
+.servis-count-pill-success{
+  background:#d1fae5;
+  border:1px solid #a7f3d0;
+  color:#065f46;
+}
+.servis-count-pill-warning{
+  background:#fef3c7;
+  border:1px solid #fde68a;
+  color:#92400e;
+}
+.servis-count-pill-info{
+  background:#dbeafe;
+  border:1px solid #93c5fd;
+  color:#1e40af;
+}
+
+/* Kart grid */
+.servis-list-grid{
+  display:grid;
+  grid-template-columns:repeat(1,minmax(0,1fr));
+  gap:var(--servis-gap);
+  margin-top:20px;
+}
+@media (min-width:900px){
+  .servis-list-grid{ grid-template-columns:repeat(2,minmax(0,1fr)); }
+}
+@media (min-width:1200px){
+  .servis-list-grid{ grid-template-columns:repeat(3,minmax(0,1fr)); }
+}
+
+/* Kart */
+.servis-list-card{
+  border:1px solid var(--servis-border);
+  border-radius:var(--servis-radius);
+  background:var(--servis-card-bg);
+  padding:12px 14px;
+  box-shadow:0 1px 2px rgba(0,0,0,.04);
+  transition:box-shadow .18s ease, transform .18s ease, border-color .18s ease;
+  position:relative;
+}
+.servis-list-card:hover{
+  box-shadow:0 6px 18px rgba(0,0,0,.08);
+  transform:translateY(-1px);
+  border-color:#d9def1;
+}
+
+/* Durum Badge - Sağ Üst Köşe */
+.servis-durum-badge{
+  position:absolute;
+  top:8px;
+  right:8px;
+  z-index:10;
+  font-size:11px;
+  font-weight:600;
+  padding:4px 8px;
+  border-radius:var(--servis-radius);
+  text-transform:uppercase;
+  letter-spacing:.5px;
+  box-shadow:0 1px 3px rgba(0,0,0,.15);
+}
+
+/* Kart içerik yapısı (bilgiler) */
+.servis-list-card-content{
+  display:flex;
+  gap:14px;
+  align-items:flex-start;
+}
+
+/* servis-list-card-image kaldırıldı - artık kullanılmıyor */
+.servis-list-card-placeholder{
+  width:80px;
+  height:80px;
+  background:#f3f4f6;
+  border-radius:4px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  color:#9ca3af;
+}
+.servis-list-card-placeholder .dashicons{
+  font-size:40px;
+  width:40px;
+  height:40px;
+}
+.servis-list-card-placeholder .dashicons-car{
+  font-size:32px;
+  width:32px;
+  height:32px;
+}
+
+/* Sağ: Bilgiler */
+.servis-list-card-info{
+  flex:1;
+  min-width:0;
+  display:flex;
+  flex-direction:column;
+}
+.servis-list-card-info h3{
+  margin:0 0 8px;
+  font-size:15px;
+  font-weight:600;
+  color:var(--servis-primary);
+  letter-spacing:.2px;
+}
+
+/* Kart içi meta satırları */
+.servis-list-meta{
+  font-size:13px;
+  color:#374151;
+  margin-bottom:12px;
+  line-height:1.6;
+}
+.servis-list-meta .row{
+  margin:.3rem 0;
+  display:flex;
+  gap:6px;
+  align-items:center;
+}
+.servis-list-meta .row span{
+  color:#6b7280;
+}
+.servis-list-meta .row strong{
+  color:#1f2937;
+  min-width:150px;
+  font-weight:600;
+}
+
+/* Aksiyonlar */
+.servis-list-actions{
+  display:flex; justify-content:flex-start; gap:8px; margin-top:auto; padding-top:12px;
+}
+.servis-list-actions .button,
+.servis-list-actions .button.button-primary,
+.servis-list-actions .button.button-small{
+  background:var(--servis-primary);
+  border-color:var(--servis-primary);
+  color:#fff;
+  box-shadow:none;
+}
+.servis-list-actions .button:hover,
+.servis-list-actions .button.button-primary:hover,
+.servis-list-actions .button.button-small:hover{
+  background:var(--servis-primary-dark);
+  border-color:var(--servis-primary-dark);
+  color:#fff;
+}
+
+/* Boş durum */
+.servis-empty{
+  padding:12px;
+  border:1px solid var(--servis-border);
+  background:#fff;
+  border-radius:var(--servis-radius);
+  color:#374151;
+  font-size:13px;
+}
+

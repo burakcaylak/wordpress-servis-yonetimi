@@ -1,0 +1,419 @@
+﻿body.wp-admin .wrap,
+body.wp-admin .wrap * {
+font-family: 'Futura LT W02 Book', 'Futura PT W02 Book', 'Futura PT', 'Futura', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+@font-face {
+font-family: 'Futura LT W02 Book';
+src: url('/font/futura-pt-w02-book.woff2') format('woff2'),
+     url('/font/futura-pt-w02-book.woff') format('woff'),
+     url('/font/futura-pt-w02-book.ttf') format('truetype'),
+     url('/font/futura-pt-w02-book.otf') format('opentype'),
+     url('/font/futura-pt-w02-book.eot') format('embedded-opentype'),
+     url('/font/futura-pt-w02-book.svg#futura-pt-w02-book') format('svg');
+font-weight: 400;
+font-style: normal;
+font-display: swap;
+}
+
+/* Admin CSS - Aylik-yemek-listesi stili ile uyumlu */
+:root{
+  --servis-primary:#19468D;
+  --servis-primary-dark:#15376d;
+  --servis-text:#111827;
+  --servis-muted:#6b7280;
+  --servis-border:#e3e7f4;
+  --servis-border-soft:#e6e8ef;
+  --servis-card-bg:#ffffff;
+  --servis-radius:.3rem;
+}
+
+/* Form iyileÅŸtirmeleri */
+.form-table th{
+  font-weight: 600;
+  color: #374151;
+}
+.form-table input[type="text"],
+.form-table input[type="tel"],
+.form-table input[type="email"],
+.form-table input[type="number"],
+.form-table select,
+.form-table textarea{
+  transition: border-color .2s ease, box-shadow .2s ease;
+}
+.form-table input[type="text"]:focus,
+.form-table input[type="tel"]:focus,
+.form-table input[type="email"]:focus,
+.form-table input[type="number"]:focus,
+.form-table select:focus,
+.form-table textarea:focus{
+  border-color: var(--servis-primary);
+  box-shadow: 0 0 0 3px rgba(25, 70, 141, 0.1);
+  outline: none;
+}
+
+.servis-durum {
+	padding: 4px 8px;
+	border-radius: 3px;
+	font-size: 12px;
+	font-weight: 600;
+}
+
+.servis-durum-aktif {
+	background: #d4edda;
+	color: #155724;
+}
+
+.servis-durum-pasif {
+	background: #f8d7da;
+	color: #721c24;
+}
+
+.servis-durum-bakimda {
+	background: #fff3cd;
+	color: #856404;
+}
+
+/* Tablo iÃ§indeki butonlar iÃ§in stil (Hizmet BÃ¶lgeleri sayfasÄ±) */
+.wp-list-table .button.button-small {
+	background: var(--servis-primary);
+	border-color: var(--servis-primary);
+	color: #fff;
+	box-shadow: none;
+	transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.wp-list-table .button.button-small:hover {
+	background: var(--servis-primary-dark);
+	border-color: var(--servis-primary-dark);
+	color: #fff;
+}
+
+/* Talepler sayfasÄ± butonlarÄ± */
+.talep-onayla {
+	background: #28a745 !important;
+	border-color: #28a745 !important;
+	color: #fff !important;
+}
+
+.talep-onayla:hover {
+	background: #218838 !important;
+	border-color: #1e7e34 !important;
+	color: #fff !important;
+}
+
+.talep-reddet {
+	background: #dc3545 !important;
+	border-color: #dc3545 !important;
+	color: #fff !important;
+}
+
+.talep-reddet:hover {
+	background: #c82333 !important;
+	border-color: #bd2130 !important;
+	color: #fff !important;
+}
+
+/* Form iÃ§indeki Ä°ptal butonu */
+.postbox .button.button-large:not(.button-primary) {
+	background: #f3f4f6;
+	border-color: #d1d5db;
+	color: #374151;
+	font-weight: 500;
+	transition: all 0.2s ease;
+}
+
+.postbox .button.button-large:not(.button-primary):hover {
+	background: #e5e7eb;
+	border-color: #9ca3af;
+	color: #111827;
+}
+
+/* Yeni Ekle butonlarÄ± (form iÃ§inde) */
+.button.button-small[style*="background: var(--servis-primary)"] {
+	background: var(--servis-primary) !important;
+	border-color: var(--servis-primary) !important;
+	color: #fff !important;
+	box-shadow: none !important;
+	transition: background-color 0.2s ease, border-color 0.2s ease !important;
+}
+
+.button.button-small[style*="background: var(--servis-primary)"]:hover {
+	background: var(--servis-primary-dark) !important;
+	border-color: var(--servis-primary-dark) !important;
+	color: #fff !important;
+}
+
+/* h2.hndle stilleri (form baÅŸlÄ±klarÄ±) */
+.postbox .hndle {
+	padding: 12px 15px !important;
+	background: #f9fafb !important;
+	border-bottom: 1px solid #e3e7f4 !important;
+	margin: 0 !important;
+	font-size: 14px !important;
+	font-weight: 600 !important;
+	line-height: 1.4 !important;
+	cursor: default !important;
+}
+
+.postbox .hndle span {
+	color: var(--servis-primary) !important;
+	font-weight: 600 !important;
+}
+
+/* Kaydet butonu stilleri (form iÃ§inde) */
+.postbox .button.button-primary.button-large {
+	width: 100% !important;
+	padding: 12px !important;
+	font-size: 14px !important;
+	font-weight: 600 !important;
+	background: var(--servis-primary) !important;
+	border-color: var(--servis-primary) !important;
+	color: #fff !important;
+	box-shadow: 0 2px 4px rgba(0,0,0,.1) !important;
+	transition: all 0.2s ease !important;
+}
+
+.postbox .button.button-primary.button-large:hover {
+	background: var(--servis-primary-dark) !important;
+	border-color: var(--servis-primary-dark) !important;
+	color: #fff !important;
+	box-shadow: 0 4px 6px rgba(0,0,0,.15) !important;
+}
+
+/* GÃ¼zergah ButonlarÄ± - Standart TasarÄ±m */
+/* GÃ¼zergah Ã‡iz butonu (Primary) */
+#guzergah-ciz-butonu {
+	background: var(--servis-primary) !important;
+	border-color: var(--servis-primary) !important;
+	color: #fff !important;
+	box-shadow: 0 2px 4px rgba(0,0,0,.1) !important;
+	transition: all 0.2s ease !important;
+	padding: 8px 16px !important;
+	font-size: 13px !important;
+	height: auto !important;
+	line-height: 1.5 !important;
+}
+
+#guzergah-ciz-butonu:hover {
+	background: var(--servis-primary-dark) !important;
+	border-color: var(--servis-primary-dark) !important;
+	color: #fff !important;
+	box-shadow: 0 4px 6px rgba(0,0,0,.15) !important;
+	transform: translateY(-1px);
+}
+
+/* Google Haritalarda GÃ¶rÃ¼ntÃ¼le butonu (Secondary) */
+#guzergah-google-maps-goruntule-onizleme {
+	background: #f3f4f6 !important;
+	border-color: #d1d5db !important;
+	color: #374151 !important;
+	font-weight: 500 !important;
+	box-shadow: none !important;
+	transition: all 0.2s ease !important;
+	padding: 8px 16px !important;
+	font-size: 13px !important;
+	height: auto !important;
+	line-height: 1.5 !important;
+}
+
+#guzergah-google-maps-goruntule-onizleme:hover {
+	background: #e5e7eb !important;
+	border-color: #9ca3af !important;
+	color: #111827 !important;
+	box-shadow: 0 2px 4px rgba(0,0,0,.05) !important;
+}
+
+/* GÃ¼zergah Modal ButonlarÄ± */
+.guzergah-modal-content .button.button-primary {
+	background: var(--servis-primary) !important;
+	border-color: var(--servis-primary) !important;
+	color: #fff !important;
+	box-shadow: 0 2px 4px rgba(0,0,0,.1) !important;
+	transition: all 0.2s ease !important;
+	padding: 8px 16px !important;
+	font-size: 13px !important;
+	height: auto !important;
+	line-height: 1.5 !important;
+}
+
+.guzergah-modal-content .button.button-primary:hover {
+	background: var(--servis-primary-dark) !important;
+	border-color: var(--servis-primary-dark) !important;
+	color: #fff !important;
+	box-shadow: 0 4px 6px rgba(0,0,0,.15) !important;
+	transform: translateY(-1px);
+}
+
+.guzergah-modal-content .button.button-secondary,
+.guzergah-modal-kapat,
+#guzergah-rota-temizle {
+	background: #f3f4f6 !important;
+	border-color: #d1d5db !important;
+	color: #374151 !important;
+	font-weight: 500 !important;
+	box-shadow: none !important;
+	transition: all 0.2s ease !important;
+	padding: 8px 16px !important;
+	font-size: 13px !important;
+	height: auto !important;
+	line-height: 1.5 !important;
+}
+
+.guzergah-modal-content .button.button-secondary:hover,
+.guzergah-modal-kapat:hover,
+#guzergah-rota-temizle:hover {
+	background: #e5e7eb !important;
+	border-color: #9ca3af !important;
+	color: #111827 !important;
+	box-shadow: 0 2px 4px rgba(0,0,0,.05) !important;
+}
+
+.guzergah-modal-content .button {
+	margin-right: 8px;
+}
+
+.guzergah-modal-content .button:last-child {
+	margin-right: 0;
+}
+
+/* Loading Spinner */
+.guzergah-loading-spinner {
+	display: inline-block;
+	width: 14px;
+	height: 14px;
+	border: 2px solid rgba(255, 255, 255, 0.3);
+	border-top-color: #fff;
+	border-radius: 50%;
+	animation: guzergah-spin 0.8s linear infinite;
+	margin-right: 8px;
+	vertical-align: middle;
+}
+
+@keyframes guzergah-spin {
+	to {
+		transform: rotate(360deg);
+	}
+}
+
+#guzergah-kaydet:disabled {
+	opacity: 0.7;
+	cursor: not-allowed;
+	pointer-events: none;
+}
+
+/* Yeni Ekle butonu tasarÄ±mÄ± */
+.page-title-action {
+	background: var(--servis-primary) !important;
+	border-color: var(--servis-primary) !important;
+	color: #fff !important;
+	font-weight: 600 !important;
+	padding: 8px 16px !important;
+	border-radius: var(--servis-radius) !important;
+	box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1) !important;
+	transition: all 0.2s ease !important;
+	text-decoration: none !important;
+	display: inline-block !important;
+	margin-left: 10px !important;
+}
+
+.page-title-action:hover {
+	background: var(--servis-primary-dark) !important;
+	border-color: var(--servis-primary-dark) !important;
+	color: #fff !important;
+	box-shadow: 0 4px 6px rgba(0, 0, 0, 0.15) !important;
+	transform: translateY(-1px);
+}
+
+.page-title-action:focus {
+	outline: none !important;
+	box-shadow: 0 0 0 3px rgba(25, 70, 141, 0.2) !important;
+}
+
+.talep-durum {
+	padding: 4px 8px;
+	border-radius: 3px;
+	font-size: 12px;
+	font-weight: 600;
+	display: inline-block;
+}
+
+.talep-durum-beklemede {
+	background: #fff3cd;
+	color: #856404;
+}
+
+.talep-durum-onaylandi {
+	background: #d4edda;
+	color: #155724;
+}
+
+.talep-durum-reddedildi {
+	background: #f8d7da;
+	color: #721c24;
+}
+
+.talep-durum-iptal {
+	background: #e2e3e5;
+	color: #383d41;
+}
+
+/* Talepler sayfasÄ± iÃ§in Ã¶zel stiller */
+.servis-empty-state {
+	text-align: center;
+	padding: 20px;
+	color: var(--servis-muted);
+}
+
+.servis-action-buttons {
+	display: flex;
+	gap: 8px;
+	flex-wrap: wrap;
+}
+
+.servis-no-action {
+	color: var(--servis-muted);
+}
+
+/* Sil ButonlarÄ± - KÄ±rmÄ±zÄ± Tema */
+.arac-sil,
+.surucu-sil,
+.durak-sil,
+.servis-sil,
+.yolcu-sil,
+.talep-sil,
+.kriter-sil,
+button.arac-sil,
+button.surucu-sil,
+button.durak-sil,
+button.servis-sil,
+button.yolcu-sil,
+button.talep-sil,
+button.kriter-sil {
+	background: #dc2626 !important;
+	border-color: #dc2626 !important;
+	color: #fff !important;
+	transition: all 0.2s ease !important;
+}
+
+.arac-sil:hover,
+.surucu-sil:hover,
+.durak-sil:hover,
+.servis-sil:hover,
+.yolcu-sil:hover,
+.talep-sil:hover,
+.kriter-sil:hover,
+button.arac-sil:hover,
+button.surucu-sil:hover,
+button.durak-sil:hover,
+button.servis-sil:hover,
+button.yolcu-sil:hover,
+button.talep-sil:hover,
+button.kriter-sil:hover {
+	background: #b91c1c !important;
+	border-color: #b91c1c !important;
+	color: #fff !important;
+}
+
+
+

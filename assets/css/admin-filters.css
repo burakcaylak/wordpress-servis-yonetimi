@@ -1,0 +1,122 @@
+/* =========================================================
+   admin-filters.css (FINAL, UNIVERSAL)
+   Kurumsal Filtre Bar — ortak beyaz tema + yardımcı sınıflar
+   Aylik-yemek-listesi stili ile uyumlu
+   ========================================================= */
+:root{
+  --servis-primary:#19468D;
+  --servis-primary-dark:#15376d;
+  --servis-text:#1f2937;
+  --servis-muted:#6b7280;
+  --servis-bar-bg:#ffffff;
+  --servis-bar-bord:#e6e8ef;
+  --servis-gap:12px;
+  --servis-min:220px;
+  --servis-pad-y:12px;
+  --servis-pad-x:14px;
+  --servis-radius:.3rem;
+  --servis-input-h:32px;
+  --servis-focus:#c7d2fe;
+}
+
+/* ===============================
+   Bar iskeleti (grid auto-fit)
+   =============================== */
+.servis-filters-bar,
+.servis-rapor-filters-bar,
+.servis-deg-filters-bar{
+  display:grid;
+  grid-template-columns:repeat(auto-fit, minmax(var(--servis-min), 1fr));
+  gap:var(--servis-gap);
+  align-items:end;
+  background:var(--servis-bar-bg);
+  padding:var(--servis-pad-y) var(--servis-pad-x);
+  border:1px solid var(--servis-bar-bord);
+  border-radius:var(--servis-radius);
+  box-sizing:border-box;
+}
+
+/* Modifiers */
+.servis-filters-bar--tight,
+.servis-rapor-filters-bar--tight,
+.servis-deg-filters-bar--tight{ --servis-min:180px; }
+
+.servis-filters-bar--dense,
+.servis-rapor-filters-bar--dense,
+.servis-deg-filters-bar--dense{ --servis-gap:10px; --servis-pad-y:10px; --servis-pad-x:12px; }
+
+.servis-filters-bar--two   { grid-template-columns:repeat(2, minmax(0, 1fr)); }
+.servis-filters-bar--three { grid-template-columns:repeat(3, minmax(0, 1fr)); }
+.servis-filters-bar--four  { grid-template-columns:repeat(4, minmax(0, 1fr)); }
+
+/* ===============================
+   Alan kutuları
+   =============================== */
+.servis-filter-item,
+.servis-rapor-filter-item{
+  display:flex;
+  flex-direction:column;
+  gap:4px;
+  min-width:0;
+}
+
+.servis-filter-item label,
+.servis-rapor-filter-item label{
+  font-size:11px;
+  font-weight:600;
+  margin-bottom:2px;
+  text-transform:uppercase;
+  letter-spacing:.04em;
+  color:var(--servis-primary);
+}
+
+/* Form kontrolleri */
+.servis-filter-item select,
+.servis-filter-item input[type="date"],
+.servis-filter-item input[type="time"],
+.servis-filter-item input[type="number"],
+.servis-filter-item input[type="text"],
+.servis-rapor-filter-item select,
+.servis-rapor-filter-item input[type="date"],
+.servis-rapor-filter-item input[type="time"],
+.servis-rapor-filter-item input[type="number"],
+.servis-rapor-filter-item input[type="text"]{
+  width:100%;
+  max-width:100%;
+  height:var(--servis-input-h);
+  box-sizing:border-box;
+  padding:6px 10px;
+  border:1px solid var(--servis-bar-bord);
+  border-radius:var(--servis-radius);
+  font-size:13px;
+}
+
+.servis-filter-item select:focus,
+.servis-filter-item input:focus,
+.servis-rapor-filter-item select:focus,
+.servis-rapor-filter-item input:focus{
+  outline:2px solid var(--servis-focus);
+  outline-offset:1px;
+  border-color:var(--servis-primary);
+}
+
+/* Butonlar */
+.servis-filter-item .button,
+.servis-rapor-filter-item .button,
+.servis-filter-button .button{
+  height:var(--servis-input-h);
+  padding:0 16px;
+  background:var(--servis-primary);
+  border-color:var(--servis-primary);
+  color:#fff;
+  font-weight:500;
+}
+
+.servis-filter-item .button:hover,
+.servis-rapor-filter-item .button:hover,
+.servis-filter-button .button:hover{
+  background:var(--servis-primary-dark);
+  border-color:var(--servis-primary-dark);
+  color:#fff;
+}
+
